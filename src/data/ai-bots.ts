@@ -5,8 +5,8 @@ import type { Bot } from '../bots.js';
 
 export const AI_BOTS_SOURCE = {
 	"repository": "https://github.com/ai-robots-txt/ai.robots.txt",
-	"commit": "eba7fddcfdac4ab9c079322464422c5c41af8f44",
-	"date": "2026-11-22T04:11:58Z"
+	"commit": "0cfd61435b6c40bdb556ee843108322477df5565",
+	"date": "2026-11-29T05:12:00Z"
 };
 
 export const AI_BOTS: readonly Bot[] = [
