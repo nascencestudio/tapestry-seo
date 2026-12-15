@@ -5,8 +5,8 @@ import type { Bot } from '../bots.js';
 
 export const AI_BOTS_SOURCE = {
 	"repository": "https://github.com/ai-robots-txt/ai.robots.txt",
-	"commit": "eba7fddcfdac4ab9c079322464422c5c41af8f44",
-	"date": "2026-11-22T04:11:58Z"
+	"commit": "c38190b10c2f25ccdd6a2fff1002fdd420e0798d",
+	"date": "2026-12-10T19:17:25Z"
 };
 
 export const AI_BOTS: readonly Bot[] = [
@@ -624,6 +624,14 @@ export const AI_BOTS: readonly Bot[] = [
 		"operator": "Firecrawl",
 		"respects": "yes",
 		"description": "FirecrawlAgent is a web crawler operated by Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications. More info can be found at https://knownagents.com/agents/firecrawlagent",
+		"source": "ai.robots.txt"
+	},
+	{
+		"name": "FreeSerpAIBot",
+		"category": "ai-search",
+		"operator": "Unknown",
+		"respects": "unknown",
+		"description": "Crawler for free web search & SERP API built for AI agents. More info can be found at https://freeserp.ai",
 		"source": "ai.robots.txt"
 	},
 	{
@@ -1451,11 +1459,35 @@ export const AI_BOTS: readonly Bot[] = [
 		"source": "ai.robots.txt"
 	},
 	{
+		"name": "Sofya-User",
+		"category": "ai-search",
+		"operator": "Sofya",
+		"respects": "yes",
+		"description": "When someone using Sofya asks for a page, for example an AI agent reading a link its user gave it, Sofya-User user agent is used.",
+		"source": "ai.robots.txt"
+	},
+	{
+		"name": "SofyaBot",
+		"category": "ai-search",
+		"operator": "Sofya",
+		"respects": "yes",
+		"description": "SofyaBot is the web crawler for Sofya. It builds Sofya's own search index, served at search.sofya.co.",
+		"source": "ai.robots.txt"
+	},
+	{
 		"name": "Spider",
 		"category": "ai-training",
 		"operator": "Unknown",
 		"respects": "unknown",
 		"description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/spider",
+		"source": "ai.robots.txt"
+	},
+	{
+		"name": "SunriseTranscriptionReach",
+		"category": "ai-training",
+		"operator": "Sunrise Transcription",
+		"respects": "unknown",
+		"description": "Scrapes data for AI training",
 		"source": "ai.robots.txt"
 	},
 	{
